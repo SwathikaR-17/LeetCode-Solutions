@@ -7,6 +7,7 @@ Just a Digital Experience of My Life Struggle with DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/0011-container-with-most-water/) | Medium |
+| [0042-trapping-rain-water](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/LeetCode/Hard/0042-trapping-rain-water/) | Hard |
 | [0074-search-a-2d-matrix](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/LeetCode/Medium/0074-search-a-2d-matrix/) | Medium |
 | [0075-sort-colors](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/LeetCode/Medium/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/LeetCode/Easy/0088-merge-sorted-array/) | Easy |
@@ -18,6 +19,7 @@ Just a Digital Experience of My Life Struggle with DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/0011-container-with-most-water/) | Medium |
+| [0042-trapping-rain-water](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/LeetCode/Hard/0042-trapping-rain-water/) | Hard |
 | [0075-sort-colors](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/LeetCode/Medium/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/LeetCode/Easy/0088-merge-sorted-array/) | Easy |
 ## Greedy
@@ -55,6 +57,7 @@ Just a Digital Experience of My Life Struggle with DSA
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/LeetCode/Hard/0042-trapping-rain-water/) | Hard |
 | [0435-non-overlapping-intervals](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/LeetCode/Medium/0435-non-overlapping-intervals/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
@@ -72,4 +75,12 @@ Just a Digital Experience of My Life Struggle with DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/LeetCode/Medium/0075-sort-colors/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/LeetCode/Hard/0042-trapping-rain-water/) | Hard |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/LeetCode/Hard/0042-trapping-rain-water/) | Hard |
 <!---LeetCode Topics End-->
