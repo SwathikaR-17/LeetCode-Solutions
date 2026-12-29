@@ -16,7 +16,7 @@ class Solution {
             return list2;
         if(list1==null && list2==null)
             return null;
-        ListNode dum = new ListNode(-1);
+        ListNode dum = new ListNode(0);
         ListNode temp = dum;
         while(list1!=null && list2!=null) {
             if(list1.val < list2.val) {
@@ -28,7 +28,7 @@ class Solution {
             }
             temp = temp.next;
         }
-        if(list1!=null) 
+        if(list1!=null)
             temp.next = list1;
         if(list2!=null)
             temp.next = list2;
