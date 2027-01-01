@@ -58,11 +58,13 @@ Just a Digital Experience of My Life Struggle with DSA
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0070-climbing-stairs](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/LeetCode/Easy/0070-climbing-stairs/) | Easy |
 | [0908-smallest-range-i](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/LeetCode/Easy/0908-smallest-range-i/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/LeetCode/Hard/0042-trapping-rain-water/) | Hard |
+| [0070-climbing-stairs](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/LeetCode/Easy/0070-climbing-stairs/) | Easy |
 | [0435-non-overlapping-intervals](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/LeetCode/Medium/0435-non-overlapping-intervals/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
@@ -124,4 +126,8 @@ Just a Digital Experience of My Life Struggle with DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/LeetCode/Easy/0094-binary-tree-inorder-traversal/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/LeetCode/Easy/0070-climbing-stairs/) | Easy |
 <!---LeetCode Topics End-->
