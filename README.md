@@ -107,6 +107,7 @@ Just a Digital Experience of My Life Struggle with DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/LeetCode/Easy/0141-linked-list-cycle/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/LeetCode/Easy/1796-second-largest-digit-in-a-string/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -135,4 +136,8 @@ Just a Digital Experience of My Life Struggle with DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/LeetCode/Easy/0278-first-bad-version/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/SwathikaR-17/LeetCode-Solutions/tree/main/LeetCode/Easy/1796-second-largest-digit-in-a-string/) | Easy |
 <!---LeetCode Topics End-->
